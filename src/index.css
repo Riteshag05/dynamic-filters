@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Thin, unobtrusive scrollbars for the horizontally scrollable data table. */
+* {
+  scrollbar-width: thin;
+}

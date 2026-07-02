@@ -1,0 +1,1309 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "email": "john.smith@company.com",
+    "department": "Engineering",
+    "role": "Software Engineer",
+    "salary": 113000,
+    "joinDate": "2021-10-18",
+    "isActive": true,
+    "skills": [
+      "Node.js",
+      "Docker",
+      "Python"
+    ],
+    "address": {
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada"
+    },
+    "projects": 3,
+    "lastReview": "2026-06-27",
+    "performanceRating": 3.6
+  },
+  {
+    "id": 2,
+    "name": "Sarah Brown",
+    "email": "sarah.brown@company.com",
+    "department": "Design",
+    "role": "UX Researcher",
+    "salary": 88000,
+    "joinDate": "2021-12-20",
+    "isActive": true,
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "address": {
+      "city": "Berlin",
+      "state": "Berlin",
+      "country": "Germany"
+    },
+    "projects": 3,
+    "lastReview": "2026-04-21",
+    "performanceRating": 3.1
+  },
+  {
+    "id": 3,
+    "name": "Michael Lopez",
+    "email": "michael.lopez@company.com",
+    "department": "Product",
+    "role": "Product Manager",
+    "salary": 182000,
+    "joinDate": "2018-12-23",
+    "isActive": false,
+    "skills": [
+      "Analytics",
+      "Product Strategy"
+    ],
+    "address": {
+      "city": "London",
+      "state": "England",
+      "country": "UK"
+    },
+    "projects": 7,
+    "lastReview": "2024-07-16",
+    "performanceRating": 3.7
+  },
+  {
+    "id": 4,
+    "name": "Priya Johnson",
+    "email": "priya.johnson@company.com",
+    "department": "Sales",
+    "role": "Sales Manager",
+    "salary": 122000,
+    "joinDate": "2019-09-23",
+    "isActive": true,
+    "skills": [
+      "Prospecting",
+      "Negotiation"
+    ],
+    "address": {
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA"
+    },
+    "projects": 2,
+    "lastReview": "2026-06-03",
+    "performanceRating": 4.2
+  },
+  {
+    "id": 5,
+    "name": "David Okafor",
+    "email": "david.okafor@company.com",
+    "department": "Marketing",
+    "role": "Marketing Specialist",
+    "salary": 86000,
+    "joinDate": "2018-05-19",
+    "isActive": true,
+    "skills": [
+      "Paid Ads",
+      "Analytics",
+      "Content",
+      "SEO"
+    ],
+    "address": {
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia"
+    },
+    "projects": 1,
+    "lastReview": "2026-06-08",
+    "performanceRating": 4.5
+  },
+  {
+    "id": 6,
+    "name": "Emily Yamamoto",
+    "email": "emily.yamamoto@company.com",
+    "department": "Finance",
+    "role": "Financial Analyst",
+    "salary": 109000,
+    "joinDate": "2020-10-01",
+    "isActive": true,
+    "skills": [
+      "Excel",
+      "SQL",
+      "Accounting"
+    ],
+    "address": {
+      "city": "London",
+      "state": "England",
+      "country": "UK"
+    },
+    "projects": 4,
+    "lastReview": "2025-08-30",
+    "performanceRating": 3.6
+  },
+  {
+    "id": 7,
+    "name": "Carlos Patel",
+    "email": "carlos.patel@company.com",
+    "department": "Data",
+    "role": "ML Engineer",
+    "salary": 140000,
+    "joinDate": "2024-12-13",
+    "isActive": true,
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 0,
+    "lastReview": "2026-06-13",
+    "performanceRating": 3.7
+  },
+  {
+    "id": 8,
+    "name": "Aisha Rossi",
+    "email": "aisha.rossi@company.com",
+    "department": "Support",
+    "role": "Support Specialist",
+    "salary": 85000,
+    "joinDate": "2024-12-13",
+    "isActive": true,
+    "skills": [
+      "Zendesk",
+      "SQL",
+      "Communication"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA"
+    },
+    "projects": 4,
+    "lastReview": "2025-11-15",
+    "performanceRating": 3.1
+  },
+  {
+    "id": 9,
+    "name": "Liam Cohen",
+    "email": "liam.cohen@company.com",
+    "department": "Engineering",
+    "role": "Engineering Manager",
+    "salary": 170000,
+    "joinDate": "2024-05-07",
+    "isActive": true,
+    "skills": [
+      "Docker",
+      "Python",
+      "TypeScript",
+      "Kubernetes",
+      "Node.js"
+    ],
+    "address": {
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia"
+    },
+    "projects": 8,
+    "lastReview": "2025-01-23",
+    "performanceRating": 4
+  },
+  {
+    "id": 10,
+    "name": "Sofia Garcia",
+    "email": "sofia.garcia@company.com",
+    "department": "Design",
+    "role": "Product Designer",
+    "salary": 87000,
+    "joinDate": "2021-09-25",
+    "isActive": false,
+    "skills": [
+      "Figma",
+      "User Research"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA"
+    },
+    "projects": 4,
+    "lastReview": "2026-06-23",
+    "performanceRating": 4.1
+  },
+  {
+    "id": 11,
+    "name": "Noah Muller",
+    "email": "noah.muller@company.com",
+    "department": "Product",
+    "role": "Senior PM",
+    "salary": 131000,
+    "joinDate": "2018-10-16",
+    "isActive": false,
+    "skills": [
+      "Product Strategy",
+      "Stakeholder Mgmt",
+      "Roadmapping",
+      "SQL",
+      "Analytics"
+    ],
+    "address": {
+      "city": "London",
+      "state": "England",
+      "country": "UK"
+    },
+    "projects": 0,
+    "lastReview": "2026-04-13",
+    "performanceRating": 4.2
+  },
+  {
+    "id": 12,
+    "name": "Mia Dubois",
+    "email": "mia.dubois@company.com",
+    "department": "Sales",
+    "role": "Account Executive",
+    "salary": 72000,
+    "joinDate": "2020-01-06",
+    "isActive": true,
+    "skills": [
+      "Negotiation",
+      "Salesforce",
+      "Prospecting"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "country": "USA"
+    },
+    "projects": 7,
+    "lastReview": "2026-02-09",
+    "performanceRating": 3.7
+  },
+  {
+    "id": 13,
+    "name": "Wei Chen",
+    "email": "wei.chen@company.com",
+    "department": "Marketing",
+    "role": "Content Lead",
+    "salary": 113000,
+    "joinDate": "2017-04-10",
+    "isActive": false,
+    "skills": [
+      "Content",
+      "Copywriting",
+      "Paid Ads"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "country": "USA"
+    },
+    "projects": 8,
+    "lastReview": "2026-06-11",
+    "performanceRating": 4
+  },
+  {
+    "id": 14,
+    "name": "Fatima Silva",
+    "email": "fatima.silva@company.com",
+    "department": "Finance",
+    "role": "Accountant",
+    "salary": 95000,
+    "joinDate": "2023-02-03",
+    "isActive": true,
+    "skills": [
+      "Accounting",
+      "Tableau",
+      "Excel",
+      "SQL",
+      "Forecasting"
+    ],
+    "address": {
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada"
+    },
+    "projects": 1,
+    "lastReview": "2026-06-20",
+    "performanceRating": 3.3
+  },
+  {
+    "id": 15,
+    "name": "James Novak",
+    "email": "james.novak@company.com",
+    "department": "Data",
+    "role": "Data Analyst",
+    "salary": 103000,
+    "joinDate": "2024-02-09",
+    "isActive": true,
+    "skills": [
+      "Spark",
+      "Tableau",
+      "Python"
+    ],
+    "address": {
+      "city": "Berlin",
+      "state": "Berlin",
+      "country": "Germany"
+    },
+    "projects": 2,
+    "lastReview": "2026-06-09",
+    "performanceRating": 3.6
+  },
+  {
+    "id": 16,
+    "name": "Olivia Kim",
+    "email": "olivia.kim@company.com",
+    "department": "Support",
+    "role": "Support Lead",
+    "salary": 116000,
+    "joinDate": "2020-02-18",
+    "isActive": false,
+    "skills": [
+      "SQL",
+      "Zendesk",
+      "Communication",
+      "Troubleshooting"
+    ],
+    "address": {
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada"
+    },
+    "projects": 8,
+    "lastReview": "2025-07-23",
+    "performanceRating": 4.8
+  },
+  {
+    "id": 17,
+    "name": "Diego Khan",
+    "email": "diego.khan@company.com",
+    "department": "Engineering",
+    "role": "Senior Developer",
+    "salary": 131000,
+    "joinDate": "2024-11-24",
+    "isActive": true,
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "TypeScript",
+      "Docker",
+      "React"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 1,
+    "lastReview": "2024-08-31",
+    "performanceRating": 3.4
+  },
+  {
+    "id": 18,
+    "name": "Hana Reyes",
+    "email": "hana.reyes@company.com",
+    "department": "Design",
+    "role": "UX Researcher",
+    "salary": 95000,
+    "joinDate": "2024-07-02",
+    "isActive": true,
+    "skills": [
+      "Prototyping",
+      "User Research"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "country": "USA"
+    },
+    "projects": 2,
+    "lastReview": "2024-09-03",
+    "performanceRating": 4.4
+  },
+  {
+    "id": 19,
+    "name": "Ethan Nguyen",
+    "email": "ethan.nguyen@company.com",
+    "department": "Product",
+    "role": "Group PM",
+    "salary": 140000,
+    "joinDate": "2024-05-19",
+    "isActive": false,
+    "skills": [
+      "Product Strategy",
+      "Stakeholder Mgmt",
+      "Analytics"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA"
+    },
+    "projects": 7,
+    "lastReview": "2026-06-26",
+    "performanceRating": 3.2
+  },
+  {
+    "id": 20,
+    "name": "Grace Anderson",
+    "email": "grace.anderson@company.com",
+    "department": "Sales",
+    "role": "Sales Manager",
+    "salary": 127000,
+    "joinDate": "2019-02-23",
+    "isActive": true,
+    "skills": [
+      "Prospecting",
+      "Salesforce",
+      "CRM",
+      "Negotiation"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "country": "USA"
+    },
+    "projects": 7,
+    "lastReview": "2026-06-17",
+    "performanceRating": 3
+  },
+  {
+    "id": 21,
+    "name": "Omar Smith",
+    "email": "omar.smith@company.com",
+    "department": "Marketing",
+    "role": "Content Lead",
+    "salary": 139000,
+    "joinDate": "2017-07-04",
+    "isActive": true,
+    "skills": [
+      "SEO",
+      "Paid Ads",
+      "Copywriting"
+    ],
+    "address": {
+      "city": "Berlin",
+      "state": "Berlin",
+      "country": "Germany"
+    },
+    "projects": 2,
+    "lastReview": "2026-06-24",
+    "performanceRating": 3.4
+  },
+  {
+    "id": 22,
+    "name": "Chloe Brown",
+    "email": "chloe.brown@company.com",
+    "department": "Finance",
+    "role": "Financial Analyst",
+    "salary": 113000,
+    "joinDate": "2017-06-22",
+    "isActive": true,
+    "skills": [
+      "SQL",
+      "Excel"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "country": "USA"
+    },
+    "projects": 1,
+    "lastReview": "2026-02-07",
+    "performanceRating": 4.5
+  },
+  {
+    "id": 23,
+    "name": "Yuki Lopez",
+    "email": "yuki.lopez@company.com",
+    "department": "Data",
+    "role": "ML Engineer",
+    "salary": 138000,
+    "joinDate": "2023-12-04",
+    "isActive": false,
+    "skills": [
+      "Machine Learning",
+      "Spark",
+      "Tableau"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA"
+    },
+    "projects": 3,
+    "lastReview": "2024-10-10",
+    "performanceRating": 4.8
+  },
+  {
+    "id": 24,
+    "name": "Lucas Johnson",
+    "email": "lucas.johnson@company.com",
+    "department": "Support",
+    "role": "Support Lead",
+    "salary": 112000,
+    "joinDate": "2022-12-10",
+    "isActive": true,
+    "skills": [
+      "Troubleshooting",
+      "Communication"
+    ],
+    "address": {
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia"
+    },
+    "projects": 0,
+    "lastReview": "2026-05-07",
+    "performanceRating": 4.1
+  },
+  {
+    "id": 25,
+    "name": "Nina Okafor",
+    "email": "nina.okafor@company.com",
+    "department": "Engineering",
+    "role": "Engineering Manager",
+    "salary": 137000,
+    "joinDate": "2024-05-10",
+    "isActive": true,
+    "skills": [
+      "Python",
+      "Docker"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 5,
+    "lastReview": "2026-05-17",
+    "performanceRating": 3.7
+  },
+  {
+    "id": 26,
+    "name": "Arjun Yamamoto",
+    "email": "arjun.yamamoto@company.com",
+    "department": "Design",
+    "role": "Design Lead",
+    "salary": 143000,
+    "joinDate": "2020-01-06",
+    "isActive": true,
+    "skills": [
+      "User Research",
+      "Accessibility",
+      "Figma",
+      "Prototyping"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA"
+    },
+    "projects": 8,
+    "lastReview": "2025-03-14",
+    "performanceRating": 3.3
+  },
+  {
+    "id": 27,
+    "name": "Emma Patel",
+    "email": "emma.patel@company.com",
+    "department": "Product",
+    "role": "Product Manager",
+    "salary": 150000,
+    "joinDate": "2024-09-12",
+    "isActive": true,
+    "skills": [
+      "SQL",
+      "Product Strategy",
+      "Stakeholder Mgmt"
+    ],
+    "address": {
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia"
+    },
+    "projects": 0,
+    "lastReview": "2026-06-03",
+    "performanceRating": 4.1
+  },
+  {
+    "id": 28,
+    "name": "Tariq Rossi",
+    "email": "tariq.rossi@company.com",
+    "department": "Sales",
+    "role": "Sales Manager",
+    "salary": 145000,
+    "joinDate": "2021-01-05",
+    "isActive": true,
+    "skills": [
+      "Negotiation",
+      "CRM",
+      "Prospecting",
+      "Salesforce"
+    ],
+    "address": {
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada"
+    },
+    "projects": 8,
+    "lastReview": "2025-03-19",
+    "performanceRating": 5
+  },
+  {
+    "id": 29,
+    "name": "Isla Cohen",
+    "email": "isla.cohen@company.com",
+    "department": "Marketing",
+    "role": "Content Lead",
+    "salary": 111000,
+    "joinDate": "2021-07-21",
+    "isActive": true,
+    "skills": [
+      "Paid Ads",
+      "SEO",
+      "Analytics"
+    ],
+    "address": {
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA"
+    },
+    "projects": 2,
+    "lastReview": "2026-04-06",
+    "performanceRating": 3.6
+  },
+  {
+    "id": 30,
+    "name": "Mateo Garcia",
+    "email": "mateo.garcia@company.com",
+    "department": "Finance",
+    "role": "Financial Analyst",
+    "salary": 99000,
+    "joinDate": "2020-09-01",
+    "isActive": true,
+    "skills": [
+      "Accounting",
+      "Excel",
+      "Forecasting"
+    ],
+    "address": {
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA"
+    },
+    "projects": 6,
+    "lastReview": "2026-05-03",
+    "performanceRating": 4.9
+  },
+  {
+    "id": 31,
+    "name": "John Silva",
+    "email": "john.silva@company.com",
+    "department": "Data",
+    "role": "Data Scientist",
+    "salary": 131000,
+    "joinDate": "2021-12-15",
+    "isActive": true,
+    "skills": [
+      "SQL",
+      "Machine Learning"
+    ],
+    "address": {
+      "city": "Berlin",
+      "state": "Berlin",
+      "country": "Germany"
+    },
+    "projects": 7,
+    "lastReview": "2026-06-08",
+    "performanceRating": 4.8
+  },
+  {
+    "id": 32,
+    "name": "Sarah Novak",
+    "email": "sarah.novak@company.com",
+    "department": "Support",
+    "role": "Support Lead",
+    "salary": 97000,
+    "joinDate": "2017-11-14",
+    "isActive": true,
+    "skills": [
+      "SQL",
+      "Troubleshooting",
+      "Communication"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA"
+    },
+    "projects": 7,
+    "lastReview": "2026-06-15",
+    "performanceRating": 4.3
+  },
+  {
+    "id": 33,
+    "name": "Michael Kim",
+    "email": "michael.kim@company.com",
+    "department": "Engineering",
+    "role": "Software Engineer",
+    "salary": 125000,
+    "joinDate": "2020-12-27",
+    "isActive": true,
+    "skills": [
+      "AWS",
+      "React",
+      "Python",
+      "TypeScript",
+      "Kubernetes"
+    ],
+    "address": {
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA"
+    },
+    "projects": 7,
+    "lastReview": "2024-07-23",
+    "performanceRating": 4.8
+  },
+  {
+    "id": 34,
+    "name": "Priya Khan",
+    "email": "priya.khan@company.com",
+    "department": "Design",
+    "role": "Design Lead",
+    "salary": 132000,
+    "joinDate": "2017-10-14",
+    "isActive": true,
+    "skills": [
+      "Accessibility",
+      "Prototyping",
+      "User Research"
+    ],
+    "address": {
+      "city": "Berlin",
+      "state": "Berlin",
+      "country": "Germany"
+    },
+    "projects": 1,
+    "lastReview": "2026-06-21",
+    "performanceRating": 4.1
+  },
+  {
+    "id": 35,
+    "name": "David Reyes",
+    "email": "david.reyes@company.com",
+    "department": "Product",
+    "role": "Group PM",
+    "salary": 135000,
+    "joinDate": "2018-01-01",
+    "isActive": true,
+    "skills": [
+      "Roadmapping",
+      "SQL",
+      "Product Strategy"
+    ],
+    "address": {
+      "city": "Bangalore",
+      "state": "KA",
+      "country": "India"
+    },
+    "projects": 2,
+    "lastReview": "2025-02-04",
+    "performanceRating": 4.2
+  },
+  {
+    "id": 36,
+    "name": "Emily Nguyen",
+    "email": "emily.nguyen@company.com",
+    "department": "Sales",
+    "role": "SDR",
+    "salary": 75000,
+    "joinDate": "2021-03-07",
+    "isActive": true,
+    "skills": [
+      "CRM",
+      "Prospecting",
+      "Salesforce",
+      "Negotiation"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 4,
+    "lastReview": "2026-06-20",
+    "performanceRating": 4
+  },
+  {
+    "id": 37,
+    "name": "Carlos Anderson",
+    "email": "carlos.anderson@company.com",
+    "department": "Marketing",
+    "role": "Content Lead",
+    "salary": 141000,
+    "joinDate": "2023-06-01",
+    "isActive": true,
+    "skills": [
+      "Copywriting",
+      "Analytics",
+      "Paid Ads",
+      "SEO"
+    ],
+    "address": {
+      "city": "Berlin",
+      "state": "Berlin",
+      "country": "Germany"
+    },
+    "projects": 4,
+    "lastReview": "2025-01-30",
+    "performanceRating": 3.9
+  },
+  {
+    "id": 38,
+    "name": "Aisha Smith",
+    "email": "aisha.smith@company.com",
+    "department": "Finance",
+    "role": "Accountant",
+    "salary": 108000,
+    "joinDate": "2020-01-11",
+    "isActive": true,
+    "skills": [
+      "Forecasting",
+      "Excel"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "country": "USA"
+    },
+    "projects": 4,
+    "lastReview": "2025-09-16",
+    "performanceRating": 4.1
+  },
+  {
+    "id": 39,
+    "name": "Liam Brown",
+    "email": "liam.brown@company.com",
+    "department": "Data",
+    "role": "Data Analyst",
+    "salary": 132000,
+    "joinDate": "2017-06-14",
+    "isActive": true,
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Machine Learning",
+      "Tableau"
+    ],
+    "address": {
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia"
+    },
+    "projects": 3,
+    "lastReview": "2026-02-28",
+    "performanceRating": 3.6
+  },
+  {
+    "id": 40,
+    "name": "Sofia Lopez",
+    "email": "sofia.lopez@company.com",
+    "department": "Support",
+    "role": "Support Specialist",
+    "salary": 92000,
+    "joinDate": "2018-06-16",
+    "isActive": false,
+    "skills": [
+      "Zendesk",
+      "Communication",
+      "SQL",
+      "Troubleshooting"
+    ],
+    "address": {
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA"
+    },
+    "projects": 8,
+    "lastReview": "2025-06-13",
+    "performanceRating": 4.2
+  },
+  {
+    "id": 41,
+    "name": "Noah Johnson",
+    "email": "noah.johnson@company.com",
+    "department": "Engineering",
+    "role": "Senior Developer",
+    "salary": 121000,
+    "joinDate": "2024-12-04",
+    "isActive": false,
+    "skills": [
+      "React",
+      "Node.js"
+    ],
+    "address": {
+      "city": "Sydney",
+      "state": "NSW",
+      "country": "Australia"
+    },
+    "projects": 0,
+    "lastReview": "2024-12-19",
+    "performanceRating": 3.9
+  },
+  {
+    "id": 42,
+    "name": "Mia Okafor",
+    "email": "mia.okafor@company.com",
+    "department": "Design",
+    "role": "Product Designer",
+    "salary": 113000,
+    "joinDate": "2017-08-05",
+    "isActive": true,
+    "skills": [
+      "Accessibility",
+      "Design Systems",
+      "Prototyping"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "country": "USA"
+    },
+    "projects": 8,
+    "lastReview": "2025-03-27",
+    "performanceRating": 4.8
+  },
+  {
+    "id": 43,
+    "name": "Wei Yamamoto",
+    "email": "wei.yamamoto@company.com",
+    "department": "Product",
+    "role": "Product Manager",
+    "salary": 191000,
+    "joinDate": "2024-08-14",
+    "isActive": true,
+    "skills": [
+      "Stakeholder Mgmt",
+      "Analytics",
+      "Product Strategy"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 8,
+    "lastReview": "2024-08-18",
+    "performanceRating": 3.5
+  },
+  {
+    "id": 44,
+    "name": "Fatima Patel",
+    "email": "fatima.patel@company.com",
+    "department": "Sales",
+    "role": "Account Executive",
+    "salary": 77000,
+    "joinDate": "2018-04-19",
+    "isActive": true,
+    "skills": [
+      "Salesforce",
+      "Prospecting",
+      "Negotiation"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 8,
+    "lastReview": "2025-01-21",
+    "performanceRating": 3.3
+  },
+  {
+    "id": 45,
+    "name": "James Rossi",
+    "email": "james.rossi@company.com",
+    "department": "Marketing",
+    "role": "Growth Marketer",
+    "salary": 111000,
+    "joinDate": "2017-05-19",
+    "isActive": false,
+    "skills": [
+      "Analytics",
+      "Copywriting",
+      "Content"
+    ],
+    "address": {
+      "city": "Bangalore",
+      "state": "KA",
+      "country": "India"
+    },
+    "projects": 4,
+    "lastReview": "2026-05-01",
+    "performanceRating": 3.8
+  },
+  {
+    "id": 46,
+    "name": "Olivia Cohen",
+    "email": "olivia.cohen@company.com",
+    "department": "Finance",
+    "role": "Financial Analyst",
+    "salary": 94000,
+    "joinDate": "2017-06-03",
+    "isActive": false,
+    "skills": [
+      "Excel",
+      "SQL",
+      "Accounting",
+      "Forecasting"
+    ],
+    "address": {
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada"
+    },
+    "projects": 2,
+    "lastReview": "2025-12-07",
+    "performanceRating": 3.9
+  },
+  {
+    "id": 47,
+    "name": "Diego Garcia",
+    "email": "diego.garcia@company.com",
+    "department": "Data",
+    "role": "ML Engineer",
+    "salary": 118000,
+    "joinDate": "2018-07-19",
+    "isActive": true,
+    "skills": [
+      "Machine Learning",
+      "Spark"
+    ],
+    "address": {
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA"
+    },
+    "projects": 8,
+    "lastReview": "2025-10-31",
+    "performanceRating": 3.6
+  },
+  {
+    "id": 48,
+    "name": "Hana Muller",
+    "email": "hana.muller@company.com",
+    "department": "Support",
+    "role": "Support Lead",
+    "salary": 128000,
+    "joinDate": "2020-12-14",
+    "isActive": true,
+    "skills": [
+      "Zendesk",
+      "Communication",
+      "Troubleshooting",
+      "SQL"
+    ],
+    "address": {
+      "city": "Bangalore",
+      "state": "KA",
+      "country": "India"
+    },
+    "projects": 3,
+    "lastReview": "2026-02-25",
+    "performanceRating": 3.2
+  },
+  {
+    "id": 49,
+    "name": "Ethan Dubois",
+    "email": "ethan.dubois@company.com",
+    "department": "Engineering",
+    "role": "Staff Engineer",
+    "salary": 132000,
+    "joinDate": "2023-12-23",
+    "isActive": true,
+    "skills": [
+      "Kubernetes",
+      "Python",
+      "Docker"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "country": "USA"
+    },
+    "projects": 7,
+    "lastReview": "2026-06-26",
+    "performanceRating": 5
+  },
+  {
+    "id": 50,
+    "name": "Grace Chen",
+    "email": "grace.chen@company.com",
+    "department": "Design",
+    "role": "UX Researcher",
+    "salary": 83000,
+    "joinDate": "2021-03-02",
+    "isActive": true,
+    "skills": [
+      "Design Systems",
+      "User Research",
+      "Accessibility",
+      "Prototyping",
+      "Figma"
+    ],
+    "address": {
+      "city": "Berlin",
+      "state": "Berlin",
+      "country": "Germany"
+    },
+    "projects": 5,
+    "lastReview": "2026-01-03",
+    "performanceRating": 4.9
+  },
+  {
+    "id": 51,
+    "name": "Omar Silva",
+    "email": "omar.silva@company.com",
+    "department": "Product",
+    "role": "Group PM",
+    "salary": 106000,
+    "joinDate": "2023-07-01",
+    "isActive": true,
+    "skills": [
+      "Roadmapping",
+      "Analytics",
+      "Stakeholder Mgmt"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 1,
+    "lastReview": "2026-06-29",
+    "performanceRating": 3.7
+  },
+  {
+    "id": 52,
+    "name": "Chloe Novak",
+    "email": "chloe.novak@company.com",
+    "department": "Sales",
+    "role": "Account Executive",
+    "salary": 85000,
+    "joinDate": "2022-11-22",
+    "isActive": true,
+    "skills": [
+      "Prospecting",
+      "Salesforce",
+      "CRM"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "country": "USA"
+    },
+    "projects": 5,
+    "lastReview": "2026-01-29",
+    "performanceRating": 4.6
+  },
+  {
+    "id": 53,
+    "name": "Yuki Kim",
+    "email": "yuki.kim@company.com",
+    "department": "Marketing",
+    "role": "Growth Marketer",
+    "salary": 93000,
+    "joinDate": "2019-11-17",
+    "isActive": true,
+    "skills": [
+      "Paid Ads",
+      "Analytics",
+      "Copywriting",
+      "SEO",
+      "Content"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "country": "USA"
+    },
+    "projects": 3,
+    "lastReview": "2026-05-13",
+    "performanceRating": 3
+  },
+  {
+    "id": 54,
+    "name": "Lucas Khan",
+    "email": "lucas.khan@company.com",
+    "department": "Finance",
+    "role": "Accountant",
+    "salary": 87000,
+    "joinDate": "2022-03-24",
+    "isActive": true,
+    "skills": [
+      "Forecasting",
+      "Accounting",
+      "SQL",
+      "Tableau"
+    ],
+    "address": {
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada"
+    },
+    "projects": 7,
+    "lastReview": "2025-03-30",
+    "performanceRating": 3
+  },
+  {
+    "id": 55,
+    "name": "Nina Reyes",
+    "email": "nina.reyes@company.com",
+    "department": "Data",
+    "role": "ML Engineer",
+    "salary": 109000,
+    "joinDate": "2023-08-18",
+    "isActive": false,
+    "skills": [
+      "SQL",
+      "Spark",
+      "Tableau",
+      "Machine Learning",
+      "Python"
+    ],
+    "address": {
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA"
+    },
+    "projects": 2,
+    "lastReview": "2026-04-16",
+    "performanceRating": 4.3
+  },
+  {
+    "id": 56,
+    "name": "Arjun Nguyen",
+    "email": "arjun.nguyen@company.com",
+    "department": "Support",
+    "role": "Support Specialist",
+    "salary": 59000,
+    "joinDate": "2021-08-03",
+    "isActive": false,
+    "skills": [
+      "Communication",
+      "Zendesk",
+      "SQL",
+      "Troubleshooting"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA"
+    },
+    "projects": 7,
+    "lastReview": "2026-05-27",
+    "performanceRating": 4
+  }
+]

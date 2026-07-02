@@ -1,0 +1,731 @@
+[
+  {
+    "id": 1,
+    "reference": "TXN-10240",
+    "customer": "Umbrella Co",
+    "amount": 2634.24,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-01-24",
+    "merchant": {
+      "name": "Shell",
+      "category": "Fuel"
+    },
+    "tags": [
+      "recurring",
+      "first-time"
+    ]
+  },
+  {
+    "id": 2,
+    "reference": "TXN-10241",
+    "customer": "Initech",
+    "amount": 1646.89,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-03-26",
+    "merchant": {
+      "name": "Shell",
+      "category": "Fuel"
+    },
+    "tags": [
+      "recurring"
+    ]
+  },
+  {
+    "id": 3,
+    "reference": "TXN-10242",
+    "customer": "Acme Corp",
+    "amount": 2841.94,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-03-18",
+    "merchant": {
+      "name": "Starbucks",
+      "category": "Dining"
+    },
+    "tags": [
+      "high-value",
+      "first-time"
+    ]
+  },
+  {
+    "id": 4,
+    "reference": "TXN-10243",
+    "customer": "Wayne Enterprises",
+    "amount": 1534.85,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-03-15",
+    "merchant": {
+      "name": "Netflix",
+      "category": "Entertainment"
+    },
+    "tags": [
+      "flagged"
+    ]
+  },
+  {
+    "id": 5,
+    "reference": "TXN-10244",
+    "customer": "Soylent Ltd",
+    "amount": 882.24,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-03-22",
+    "merchant": {
+      "name": "Uber",
+      "category": "Travel"
+    },
+    "tags": []
+  },
+  {
+    "id": 6,
+    "reference": "TXN-10245",
+    "customer": "Wonka Inc",
+    "amount": 514.94,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-03-06",
+    "merchant": {
+      "name": "Uber",
+      "category": "Travel"
+    },
+    "tags": [
+      "first-time",
+      "promo"
+    ]
+  },
+  {
+    "id": 7,
+    "reference": "TXN-10246",
+    "customer": "Wayne Enterprises",
+    "amount": 2217.04,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-01-14",
+    "merchant": {
+      "name": "Shell",
+      "category": "Fuel"
+    },
+    "tags": [
+      "recurring",
+      "international",
+      "first-time"
+    ]
+  },
+  {
+    "id": 8,
+    "reference": "TXN-10247",
+    "customer": "Pied Piper",
+    "amount": 181.32,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-04-03",
+    "merchant": {
+      "name": "Whole Foods",
+      "category": "Groceries"
+    },
+    "tags": [
+      "recurring"
+    ]
+  },
+  {
+    "id": 9,
+    "reference": "TXN-10248",
+    "customer": "Tyrell Corp",
+    "amount": 665.94,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Refunded",
+    "isRefunded": true,
+    "createdAt": "2026-01-25",
+    "merchant": {
+      "name": "Netflix",
+      "category": "Entertainment"
+    },
+    "tags": [
+      "flagged",
+      "first-time",
+      "recurring"
+    ]
+  },
+  {
+    "id": 10,
+    "reference": "TXN-10249",
+    "customer": "Acme Corp",
+    "amount": 3801.25,
+    "currency": "USD",
+    "paymentMethod": "Wallet",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2025-12-23",
+    "merchant": {
+      "name": "Starbucks",
+      "category": "Dining"
+    },
+    "tags": [
+      "promo",
+      "recurring",
+      "high-value"
+    ]
+  },
+  {
+    "id": 11,
+    "reference": "TXN-10250",
+    "customer": "Wonka Inc",
+    "amount": 3491.92,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-01-07",
+    "merchant": {
+      "name": "Netflix",
+      "category": "Entertainment"
+    },
+    "tags": [
+      "first-time",
+      "high-value",
+      "international"
+    ]
+  },
+  {
+    "id": 12,
+    "reference": "TXN-10251",
+    "customer": "Tyrell Corp",
+    "amount": 892.02,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-05-17",
+    "merchant": {
+      "name": "Delta Airlines",
+      "category": "Travel"
+    },
+    "tags": [
+      "high-value"
+    ]
+  },
+  {
+    "id": 13,
+    "reference": "TXN-10252",
+    "customer": "Wonka Inc",
+    "amount": 902.49,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-01-08",
+    "merchant": {
+      "name": "Delta Airlines",
+      "category": "Travel"
+    },
+    "tags": [
+      "recurring",
+      "international",
+      "first-time"
+    ]
+  },
+  {
+    "id": 14,
+    "reference": "TXN-10253",
+    "customer": "Wonka Inc",
+    "amount": 3408.84,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-03-23",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": []
+  },
+  {
+    "id": 15,
+    "reference": "TXN-10254",
+    "customer": "Wayne Enterprises",
+    "amount": 2594.75,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-03-26",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": [
+      "recurring",
+      "promo",
+      "international"
+    ]
+  },
+  {
+    "id": 16,
+    "reference": "TXN-10255",
+    "customer": "Acme Corp",
+    "amount": 106.93,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-03-08",
+    "merchant": {
+      "name": "Uber",
+      "category": "Travel"
+    },
+    "tags": [
+      "recurring"
+    ]
+  },
+  {
+    "id": 17,
+    "reference": "TXN-10256",
+    "customer": "Umbrella Co",
+    "amount": 4461.96,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-02-27",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": []
+  },
+  {
+    "id": 18,
+    "reference": "TXN-10257",
+    "customer": "Globex",
+    "amount": 2598.36,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-03-19",
+    "merchant": {
+      "name": "Shell",
+      "category": "Fuel"
+    },
+    "tags": [
+      "first-time"
+    ]
+  },
+  {
+    "id": 19,
+    "reference": "TXN-10258",
+    "customer": "Wayne Enterprises",
+    "amount": 975.12,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-06-20",
+    "merchant": {
+      "name": "Whole Foods",
+      "category": "Groceries"
+    },
+    "tags": [
+      "recurring"
+    ]
+  },
+  {
+    "id": 20,
+    "reference": "TXN-10259",
+    "customer": "Wayne Enterprises",
+    "amount": 4075.7,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Refunded",
+    "isRefunded": true,
+    "createdAt": "2026-03-05",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": []
+  },
+  {
+    "id": 21,
+    "reference": "TXN-10260",
+    "customer": "Cyberdyne",
+    "amount": 4384.56,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2025-12-17",
+    "merchant": {
+      "name": "Delta Airlines",
+      "category": "Travel"
+    },
+    "tags": [
+      "promo"
+    ]
+  },
+  {
+    "id": 22,
+    "reference": "TXN-10261",
+    "customer": "Acme Corp",
+    "amount": 2592.57,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-01-24",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": [
+      "first-time",
+      "high-value",
+      "international"
+    ]
+  },
+  {
+    "id": 23,
+    "reference": "TXN-10262",
+    "customer": "Stark Industries",
+    "amount": 418.88,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-01-24",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": [
+      "first-time"
+    ]
+  },
+  {
+    "id": 24,
+    "reference": "TXN-10263",
+    "customer": "Initech",
+    "amount": 2082.37,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Refunded",
+    "isRefunded": true,
+    "createdAt": "2026-04-09",
+    "merchant": {
+      "name": "Starbucks",
+      "category": "Dining"
+    },
+    "tags": [
+      "international",
+      "recurring"
+    ]
+  },
+  {
+    "id": 25,
+    "reference": "TXN-10264",
+    "customer": "Wonka Inc",
+    "amount": 3301.93,
+    "currency": "USD",
+    "paymentMethod": "Wallet",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2025-12-16",
+    "merchant": {
+      "name": "Delta Airlines",
+      "category": "Travel"
+    },
+    "tags": []
+  },
+  {
+    "id": 26,
+    "reference": "TXN-10265",
+    "customer": "Hooli",
+    "amount": 1386.26,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-03-15",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": []
+  },
+  {
+    "id": 27,
+    "reference": "TXN-10266",
+    "customer": "Initech",
+    "amount": 4544.65,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-01-19",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": []
+  },
+  {
+    "id": 28,
+    "reference": "TXN-10267",
+    "customer": "Wonka Inc",
+    "amount": 4392.7,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-02-03",
+    "merchant": {
+      "name": "Netflix",
+      "category": "Entertainment"
+    },
+    "tags": [
+      "first-time"
+    ]
+  },
+  {
+    "id": 29,
+    "reference": "TXN-10268",
+    "customer": "Soylent Ltd",
+    "amount": 2922.1,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2025-12-25",
+    "merchant": {
+      "name": "Apple Store",
+      "category": "Electronics"
+    },
+    "tags": [
+      "flagged",
+      "international"
+    ]
+  },
+  {
+    "id": 30,
+    "reference": "TXN-10269",
+    "customer": "Soylent Ltd",
+    "amount": 1833.07,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-01-25",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": []
+  },
+  {
+    "id": 31,
+    "reference": "TXN-10270",
+    "customer": "Globex",
+    "amount": 4770.82,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Refunded",
+    "isRefunded": true,
+    "createdAt": "2026-06-02",
+    "merchant": {
+      "name": "Starbucks",
+      "category": "Dining"
+    },
+    "tags": [
+      "high-value",
+      "promo"
+    ]
+  },
+  {
+    "id": 32,
+    "reference": "TXN-10271",
+    "customer": "Globex",
+    "amount": 326.6,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-06-10",
+    "merchant": {
+      "name": "Apple Store",
+      "category": "Electronics"
+    },
+    "tags": [
+      "promo",
+      "high-value"
+    ]
+  },
+  {
+    "id": 33,
+    "reference": "TXN-10272",
+    "customer": "Wonka Inc",
+    "amount": 1454.29,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-04-02",
+    "merchant": {
+      "name": "Starbucks",
+      "category": "Dining"
+    },
+    "tags": []
+  },
+  {
+    "id": 34,
+    "reference": "TXN-10273",
+    "customer": "Pied Piper",
+    "amount": 540.99,
+    "currency": "USD",
+    "paymentMethod": "UPI",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-02-10",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": [
+      "recurring",
+      "promo"
+    ]
+  },
+  {
+    "id": 35,
+    "reference": "TXN-10274",
+    "customer": "Soylent Ltd",
+    "amount": 2499.42,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Pending",
+    "isRefunded": false,
+    "createdAt": "2026-06-15",
+    "merchant": {
+      "name": "Shell",
+      "category": "Fuel"
+    },
+    "tags": [
+      "flagged"
+    ]
+  },
+  {
+    "id": 36,
+    "reference": "TXN-10275",
+    "customer": "Stark Industries",
+    "amount": 1381.82,
+    "currency": "USD",
+    "paymentMethod": "Wallet",
+    "status": "Refunded",
+    "isRefunded": true,
+    "createdAt": "2026-03-24",
+    "merchant": {
+      "name": "Whole Foods",
+      "category": "Groceries"
+    },
+    "tags": [
+      "flagged",
+      "promo"
+    ]
+  },
+  {
+    "id": 37,
+    "reference": "TXN-10276",
+    "customer": "Wonka Inc",
+    "amount": 2561.32,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-06-25",
+    "merchant": {
+      "name": "Shell",
+      "category": "Fuel"
+    },
+    "tags": [
+      "high-value",
+      "international",
+      "promo"
+    ]
+  },
+  {
+    "id": 38,
+    "reference": "TXN-10277",
+    "customer": "Wonka Inc",
+    "amount": 3601.46,
+    "currency": "USD",
+    "paymentMethod": "Wallet",
+    "status": "Refunded",
+    "isRefunded": true,
+    "createdAt": "2026-06-10",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": [
+      "international"
+    ]
+  },
+  {
+    "id": 39,
+    "reference": "TXN-10278",
+    "customer": "Pied Piper",
+    "amount": 708.28,
+    "currency": "USD",
+    "paymentMethod": "Bank Transfer",
+    "status": "Completed",
+    "isRefunded": false,
+    "createdAt": "2026-03-10",
+    "merchant": {
+      "name": "Amazon",
+      "category": "Retail"
+    },
+    "tags": [
+      "international",
+      "high-value",
+      "flagged"
+    ]
+  },
+  {
+    "id": 40,
+    "reference": "TXN-10279",
+    "customer": "Wonka Inc",
+    "amount": 69.18,
+    "currency": "USD",
+    "paymentMethod": "Card",
+    "status": "Failed",
+    "isRefunded": false,
+    "createdAt": "2026-06-10",
+    "merchant": {
+      "name": "Whole Foods",
+      "category": "Groceries"
+    },
+    "tags": [
+      "recurring"
+    ]
+  }
+]
